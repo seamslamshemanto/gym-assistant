@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.web.gym_assistant_168b0.twa",
+      "sha256_cert_fingerprints": [
+        "BF:CD:A0:1D:01:14:CC:85:87:54:A9:DE:AE:91:12:7B:63:1F:42:D3:9E:3D:2D:BD:6E:12:00:39:30:79:9E:FE"
+      ]
+    }
+  }
+]
